@@ -1,5 +1,7 @@
 #lang info
 
+(define name "obd2")
+
 (define version "0.1")
 ;; Multi-collection package shape: the collection is the `obd2/` subdirectory.
 (define collection 'multi)
