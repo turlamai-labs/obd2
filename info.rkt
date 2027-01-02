@@ -16,4 +16,4 @@
 ;; Documentation is declared in obd2/info.rkt (collection level) — `raco
 ;; setup` only discovers scribblings from a collection's own info.rkt for
 ;; `collection 'multi` packages.
-(define test-omit-paths '("obd2/scribblings"))
+(define test-omit-paths '("obd2-doc"))
