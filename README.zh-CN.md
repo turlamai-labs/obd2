@@ -43,7 +43,7 @@ raco pkg install obd2
 ```
 
 [可执行入门示例](obd2/examples/quickstart.rkt)对以上参考向量逐项断言。
-[权威 Scribble API 手册](obd2/scribblings/obd2.scrbl)定义公开契约与错误行为。
+[权威 Scribble API 手册](obd2-doc/scribblings/obd2.scrbl)定义公开契约与错误行为。
 
 ### 范围
 

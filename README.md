@@ -46,7 +46,7 @@ automatically: the caller owns transport and timeout handling.
 ```
 
 The [executable quickstart](obd2/examples/quickstart.rkt) asserts all of these
-reference vectors. The [Scribble API manual](obd2/scribblings/obd2.scrbl)
+reference vectors. The [Scribble API manual](obd2-doc/scribblings/obd2.scrbl)
 defines the public contracts and error behavior.
 
 ### Scope
